@@ -1,0 +1,25 @@
+{{#if article}}
+  <article class="article">
+    <header class="article-header">
+      <h1>{{article.name}}</h1>
+      <p class="meta">Published {{article.published}}</p>
+
+      <p class="meta">
+        Author
+        <a href="/author/{{article.author_id}}">{{article.author_name}}</a>
+      </p>
+    </header>
+
+    <img class="article-hero" src="/images/{{article.image}}" alt="{{article.name}}" />
+
+    <section class="article-body">
+      {{{article.body}}}
+    </section>
+
+    <p class="back-link">
+      <a href="/">← tagasi avalehele</a>
+    </p>
+  </article>
+{{else}}
+  <p>Article not found.</p>
+{{/if}}

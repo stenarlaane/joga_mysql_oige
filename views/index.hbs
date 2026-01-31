@@ -1,0 +1,16 @@
+<h1 class="page-title">Homepage</h1>
+
+{{#if articles.length}}
+  <section class="cards">
+    {{#each articles}}
+      <article class="card">
+        <a class="card-link" href="/article/{{slug}}">
+          <img class="card-img" src="/images/{{image}}" alt="{{name}}" />
+          <h2 class="card-title">{{name}}</h2>
+        </a>
+      </article>
+    {{/each}}
+  </section>
+{{else}}
+  <p>Ühtegi artiklit ei leitud.</p>
+{{/if}}
